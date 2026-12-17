@@ -1,0 +1,12 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.pio/
+.venv/
+__pycache__/
+*.py[cod]
+data/measurements/*
+!data/measurements/.gitkeep
+data/images/*
+!data/images/.gitkeep

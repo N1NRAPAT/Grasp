@@ -1,0 +1,18 @@
+services:
+  application:
+    build: ./application
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      GATEWAY_HOST: ${GATEWAY_HOST:-simulator}
+      GATEWAY_PORT: ${GATEWAY_PORT:-9000}
+    volumes:
+      - ./application:/app
+      - ./data:/data
+      - ./shared:/shared:ro
+  simulator:
+    profiles: [simulation]
+    build: ./simulator
+    volumes:
+      - ./simulator:/app
+      - ./shared:/shared:ro

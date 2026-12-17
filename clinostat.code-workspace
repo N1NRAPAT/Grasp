@@ -1,0 +1,25 @@
+{
+  "folders": [
+    {
+      "name": "Clinostat",
+      "path": "."
+    },
+    {
+      "name": "ESP32 firmware",
+      "path": "firmware"
+    }
+  ],
+  "extensions": {
+    "recommendations": [
+      "platformio.platformio-ide",
+      "ms-python.python",
+      "ms-azuretools.vscode-docker"
+    ]
+  },
+  "settings": {
+    "files.exclude": {
+      "**/.pio": true,
+      "**/__pycache__": true
+    }
+  }
+}

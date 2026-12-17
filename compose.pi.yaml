@@ -1,0 +1,11 @@
+services:
+  gateway:
+    build: ./gateway
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - ./gateway:/app
+      - ./shared:/shared:ro
+      - ./data:/data
+    restart: unless-stopped
