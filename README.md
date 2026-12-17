@@ -1,4 +1,4 @@
-# Clinostat — configured development scaffold
+# Grasp — configured development scaffold
 
 ## Mac setup
 Install VS Code, PlatformIO IDE extension, Docker Desktop and Git. Open `clinostat.code-workspace`. Start Docker Desktop.
