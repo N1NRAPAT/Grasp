@@ -2,7 +2,7 @@
 
 void setup() {
     Serial.begin(115200);
-    Serial.println("Clinostat firmware ready");
+    Serial.println("Grasp firmware ready");
 }
 
 void loop() {

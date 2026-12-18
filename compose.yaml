@@ -16,3 +16,10 @@ services:
     volumes:
       - ./simulator:/app
       - ./shared:/shared:ro
+  machine_learning:
+    profiles: [ml]
+    build: ./machine_learning
+    volumes:
+      - ./machine_learning:/app
+      - ./data:/data
+      - ./shared:/shared:ro
