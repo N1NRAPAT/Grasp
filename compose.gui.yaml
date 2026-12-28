@@ -1,0 +1,12 @@
+services:
+  gui-simulation:
+    build: ./application
+    command: ["python", "gui/dashboard.py"]
+    environment:
+      GUI_HOST: 0.0.0.0
+      GUI_PORT: "8080"
+      PYTHONDONTWRITEBYTECODE: "1"
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - ./application:/app:ro

@@ -1,0 +1,5095 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "sample_interval_s": 2.0,
+  "units": {
+    "elapsed_s": "s",
+    "environment.relative_humidity_pct": "% RH",
+    "environment.soil_water_content_pct": "% VWC",
+    "environment.temperature_c": "°C",
+    "environment.co2_ppm": "ppm (molar fraction)",
+    "mechanics.*.target_rpm": "rev/min",
+    "mechanics.*.speed_rpm": "rev/min",
+    "mechanics.*.angle_deg": "deg",
+    "mechanics.*.angular_velocity_rad_s": "rad/s",
+    "mechanics.*.radius_m": "m",
+    "mechanics.*.centripetal_acceleration_m_s2": "m/s²"
+  },
+  "assumptions": {
+    "soil_water_content": "Volumetric water content (VWC); no ADC calibration assumed.",
+    "axis_radii": "Illustrative radii; these are not measured CAD dimensions.",
+    "acceleration": "Single-axis r*omega^2 estimate at illustrative radius; not combined acceleration or effective gravity.",
+    "time": "Elapsed simulation seconds, not observed timestamps.",
+    "purpose": "GUI and data-contract testing only; not agronomic target values or measured data."
+  },
+  "samples": [
+    {
+      "sequence": 0,
+      "elapsed_s": 0.0,
+      "environment": {
+        "temperature_c": 23.5,
+        "relative_humidity_pct": 67.7,
+        "soil_water_content_pct": 36.8,
+        "co2_ppm": 486.1
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1995,
+          "angle_deg": 0.0,
+          "angular_velocity_rad_s": 0.1256113,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001577821
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8092,
+          "angle_deg": 0.0,
+          "angular_velocity_rad_s": 0.0847392,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000430844
+        }
+      }
+    },
+    {
+      "sequence": 1,
+      "elapsed_s": 2.0,
+      "environment": {
+        "temperature_c": 23.51,
+        "relative_humidity_pct": 67.7,
+        "soil_water_content_pct": 36.79,
+        "co2_ppm": 485.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2029,
+          "angle_deg": 14.4144,
+          "angular_velocity_rad_s": 0.1259674,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001586778
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8208,
+          "angle_deg": 9.78,
+          "angular_velocity_rad_s": 0.085954,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000443285
+        }
+      }
+    },
+    {
+      "sequence": 2,
+      "elapsed_s": 4.0,
+      "environment": {
+        "temperature_c": 23.53,
+        "relative_humidity_pct": 67.74,
+        "soil_water_content_pct": 36.77,
+        "co2_ppm": 484.0
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.205,
+          "angle_deg": 28.8618,
+          "angular_velocity_rad_s": 0.1261873,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001592324
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8222,
+          "angle_deg": 19.638,
+          "angular_velocity_rad_s": 0.0861006,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000444799
+        }
+      }
+    },
+    {
+      "sequence": 3,
+      "elapsed_s": 6.0,
+      "environment": {
+        "temperature_c": 23.52,
+        "relative_humidity_pct": 67.73,
+        "soil_water_content_pct": 36.82,
+        "co2_ppm": 483.5
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2046,
+          "angle_deg": 43.3194,
+          "angular_velocity_rad_s": 0.1261454,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001591267
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8195,
+          "angle_deg": 29.4882,
+          "angular_velocity_rad_s": 0.0858178,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000441882
+        }
+      }
+    },
+    {
+      "sequence": 4,
+      "elapsed_s": 8.0,
+      "environment": {
+        "temperature_c": 23.54,
+        "relative_humidity_pct": 67.72,
+        "soil_water_content_pct": 36.81,
+        "co2_ppm": 486.3
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2109,
+          "angle_deg": 57.8124,
+          "angular_velocity_rad_s": 0.1268052,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001607955
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8134,
+          "angle_deg": 39.2856,
+          "angular_velocity_rad_s": 0.085179,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000435328
+        }
+      }
+    },
+    {
+      "sequence": 5,
+      "elapsed_s": 10.0,
+      "environment": {
+        "temperature_c": 23.54,
+        "relative_humidity_pct": 67.6,
+        "soil_water_content_pct": 36.71,
+        "co2_ppm": 485.3
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2058,
+          "angle_deg": 72.3126,
+          "angular_velocity_rad_s": 0.1262711,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001594439
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8215,
+          "angle_deg": 49.095,
+          "angular_velocity_rad_s": 0.0860273,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000444042
+        }
+      }
+    },
+    {
+      "sequence": 6,
+      "elapsed_s": 12.0,
+      "environment": {
+        "temperature_c": 23.55,
+        "relative_humidity_pct": 67.64,
+        "soil_water_content_pct": 36.83,
+        "co2_ppm": 484.9
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2108,
+          "angle_deg": 86.8122,
+          "angular_velocity_rad_s": 0.1267947,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001607689
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8167,
+          "angle_deg": 58.9242,
+          "angular_velocity_rad_s": 0.0855246,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000438868
+        }
+      }
+    },
+    {
+      "sequence": 7,
+      "elapsed_s": 14.0,
+      "environment": {
+        "temperature_c": 23.54,
+        "relative_humidity_pct": 67.85,
+        "soil_water_content_pct": 36.82,
+        "co2_ppm": 487.2
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2152,
+          "angle_deg": 101.3682,
+          "angular_velocity_rad_s": 0.1272554,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001619395
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8195,
+          "angle_deg": 68.7414,
+          "angular_velocity_rad_s": 0.0858178,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000441882
+        }
+      }
+    },
+    {
+      "sequence": 8,
+      "elapsed_s": 16.0,
+      "environment": {
+        "temperature_c": 23.53,
+        "relative_humidity_pct": 67.7,
+        "soil_water_content_pct": 36.78,
+        "co2_ppm": 487.7
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.213,
+          "angle_deg": 115.9374,
+          "angular_velocity_rad_s": 0.1270251,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001613537
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8264,
+          "angle_deg": 78.6168,
+          "angular_velocity_rad_s": 0.0865404,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000449355
+        }
+      }
+    },
+    {
+      "sequence": 9,
+      "elapsed_s": 18.0,
+      "environment": {
+        "temperature_c": 23.53,
+        "relative_humidity_pct": 67.67,
+        "soil_water_content_pct": 36.82,
+        "co2_ppm": 489.3
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2172,
+          "angle_deg": 130.5186,
+          "angular_velocity_rad_s": 0.1274649,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.00162473
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8197,
+          "angle_deg": 88.4934,
+          "angular_velocity_rad_s": 0.0858388,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000442098
+        }
+      }
+    },
+    {
+      "sequence": 10,
+      "elapsed_s": 20.0,
+      "environment": {
+        "temperature_c": 23.59,
+        "relative_humidity_pct": 67.77,
+        "soil_water_content_pct": 36.75,
+        "co2_ppm": 486.6
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2199,
+          "angle_deg": 145.1412,
+          "angular_velocity_rad_s": 0.1277476,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001631946
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8097,
+          "angle_deg": 98.2698,
+          "angular_velocity_rad_s": 0.0847916,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000431377
+        }
+      }
+    },
+    {
+      "sequence": 11,
+      "elapsed_s": 22.0,
+      "environment": {
+        "temperature_c": 23.56,
+        "relative_humidity_pct": 67.81,
+        "soil_water_content_pct": 36.79,
+        "co2_ppm": 488.7
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2192,
+          "angle_deg": 159.7758,
+          "angular_velocity_rad_s": 0.1276743,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001630073
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8236,
+          "angle_deg": 108.0696,
+          "angular_velocity_rad_s": 0.0862472,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000446315
+        }
+      }
+    },
+    {
+      "sequence": 12,
+      "elapsed_s": 24.0,
+      "environment": {
+        "temperature_c": 23.58,
+        "relative_humidity_pct": 67.73,
+        "soil_water_content_pct": 36.78,
+        "co2_ppm": 486.6
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2213,
+          "angle_deg": 174.4188,
+          "angular_velocity_rad_s": 0.1278942,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001635694
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8107,
+          "angle_deg": 117.8754,
+          "angular_velocity_rad_s": 0.0848963,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000432443
+        }
+      }
+    },
+    {
+      "sequence": 13,
+      "elapsed_s": 26.0,
+      "environment": {
+        "temperature_c": 23.57,
+        "relative_humidity_pct": 67.87,
+        "soil_water_content_pct": 36.77,
+        "co2_ppm": 487.6
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2105,
+          "angle_deg": 189.0096,
+          "angular_velocity_rad_s": 0.1267633,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001606892
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8072,
+          "angle_deg": 127.5828,
+          "angular_velocity_rad_s": 0.0845298,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000428717
+        }
+      }
+    },
+    {
+      "sequence": 14,
+      "elapsed_s": 28.0,
+      "environment": {
+        "temperature_c": 23.56,
+        "relative_humidity_pct": 67.84,
+        "soil_water_content_pct": 36.84,
+        "co2_ppm": 488.3
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.219,
+          "angle_deg": 203.5866,
+          "angular_velocity_rad_s": 0.1276534,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001629539
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8106,
+          "angle_deg": 137.2896,
+          "angular_velocity_rad_s": 0.0848858,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000432336
+        }
+      }
+    },
+    {
+      "sequence": 15,
+      "elapsed_s": 30.0,
+      "environment": {
+        "temperature_c": 23.61,
+        "relative_humidity_pct": 67.9,
+        "soil_water_content_pct": 36.81,
+        "co2_ppm": 487.0
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2215,
+          "angle_deg": 218.2296,
+          "angular_velocity_rad_s": 0.1279152,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001636229
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8098,
+          "angle_deg": 147.012,
+          "angular_velocity_rad_s": 0.0848021,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000431483
+        }
+      }
+    },
+    {
+      "sequence": 16,
+      "elapsed_s": 32.0,
+      "environment": {
+        "temperature_c": 23.62,
+        "relative_humidity_pct": 67.81,
+        "soil_water_content_pct": 36.86,
+        "co2_ppm": 488.2
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.224,
+          "angle_deg": 232.9026,
+          "angular_velocity_rad_s": 0.128177,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001642934
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8069,
+          "angle_deg": 156.7122,
+          "angular_velocity_rad_s": 0.0844984,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000428398
+        }
+      }
+    },
+    {
+      "sequence": 17,
+      "elapsed_s": 34.0,
+      "environment": {
+        "temperature_c": 23.58,
+        "relative_humidity_pct": 67.7,
+        "soil_water_content_pct": 36.79,
+        "co2_ppm": 491.1
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2204,
+          "angle_deg": 247.569,
+          "angular_velocity_rad_s": 0.1278,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001633284
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8073,
+          "angle_deg": 166.3974,
+          "angular_velocity_rad_s": 0.0845403,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000428823
+        }
+      }
+    },
+    {
+      "sequence": 18,
+      "elapsed_s": 36.0,
+      "environment": {
+        "temperature_c": 23.54,
+        "relative_humidity_pct": 67.89,
+        "soil_water_content_pct": 36.81,
+        "co2_ppm": 488.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2139,
+          "angle_deg": 262.1748,
+          "angular_velocity_rad_s": 0.1271193,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001615932
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8025,
+          "angle_deg": 176.0562,
+          "angular_velocity_rad_s": 0.0840376,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000423739
+        }
+      }
+    },
+    {
+      "sequence": 19,
+      "elapsed_s": 38.0,
+      "environment": {
+        "temperature_c": 23.65,
+        "relative_humidity_pct": 67.72,
+        "soil_water_content_pct": 36.78,
+        "co2_ppm": 491.5
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2137,
+          "angle_deg": 276.7404,
+          "angular_velocity_rad_s": 0.1270984,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001615399
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7991,
+          "angle_deg": 185.6658,
+          "angular_velocity_rad_s": 0.0836816,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000420156
+        }
+      }
+    },
+    {
+      "sequence": 20,
+      "elapsed_s": 40.0,
+      "environment": {
+        "temperature_c": 23.61,
+        "relative_humidity_pct": 67.7,
+        "soil_water_content_pct": 36.8,
+        "co2_ppm": 487.9
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2179,
+          "angle_deg": 291.33,
+          "angular_velocity_rad_s": 0.1275382,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001626599
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7986,
+          "angle_deg": 195.252,
+          "angular_velocity_rad_s": 0.0836292,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000419631
+        }
+      }
+    },
+    {
+      "sequence": 21,
+      "elapsed_s": 42.0,
+      "environment": {
+        "temperature_c": 23.67,
+        "relative_humidity_pct": 67.86,
+        "soil_water_content_pct": 36.84,
+        "co2_ppm": 487.9
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2125,
+          "angle_deg": 305.9124,
+          "angular_velocity_rad_s": 0.1269727,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001612207
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7979,
+          "angle_deg": 204.831,
+          "angular_velocity_rad_s": 0.0835559,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000418895
+        }
+      }
+    },
+    {
+      "sequence": 22,
+      "elapsed_s": 44.0,
+      "environment": {
+        "temperature_c": 23.66,
+        "relative_humidity_pct": 67.66,
+        "soil_water_content_pct": 36.83,
+        "co2_ppm": 491.0
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2177,
+          "angle_deg": 320.4936,
+          "angular_velocity_rad_s": 0.1275172,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001626065
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7975,
+          "angle_deg": 214.4034,
+          "angular_velocity_rad_s": 0.083514,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000418475
+        }
+      }
+    },
+    {
+      "sequence": 23,
+      "elapsed_s": 46.0,
+      "environment": {
+        "temperature_c": 23.62,
+        "relative_humidity_pct": 67.78,
+        "soil_water_content_pct": 36.75,
+        "co2_ppm": 490.6
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2092,
+          "angle_deg": 335.055,
+          "angular_velocity_rad_s": 0.1266271,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001603443
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8008,
+          "angle_deg": 223.9932,
+          "angular_velocity_rad_s": 0.0838596,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000421946
+        }
+      }
+    },
+    {
+      "sequence": 24,
+      "elapsed_s": 48.0,
+      "environment": {
+        "temperature_c": 23.61,
+        "relative_humidity_pct": 67.87,
+        "soil_water_content_pct": 36.74,
+        "co2_ppm": 489.9
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2093,
+          "angle_deg": 349.566,
+          "angular_velocity_rad_s": 0.1266376,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001603708
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7943,
+          "angle_deg": 233.5638,
+          "angular_velocity_rad_s": 0.0831789,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000415124
+        }
+      }
+    },
+    {
+      "sequence": 25,
+      "elapsed_s": 50.0,
+      "environment": {
+        "temperature_c": 23.67,
+        "relative_humidity_pct": 67.84,
+        "soil_water_content_pct": 36.75,
+        "co2_ppm": 491.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2085,
+          "angle_deg": 4.0728,
+          "angular_velocity_rad_s": 0.1265538,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001601587
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7913,
+          "angle_deg": 243.0774,
+          "angular_velocity_rad_s": 0.0828647,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000411994
+        }
+      }
+    },
+    {
+      "sequence": 26,
+      "elapsed_s": 52.0,
+      "environment": {
+        "temperature_c": 23.62,
+        "relative_humidity_pct": 67.96,
+        "soil_water_content_pct": 36.8,
+        "co2_ppm": 492.0
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2096,
+          "angle_deg": 18.5814,
+          "angular_velocity_rad_s": 0.126669,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001604504
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7902,
+          "angle_deg": 252.5664,
+          "angular_velocity_rad_s": 0.0827496,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000410849
+        }
+      }
+    },
+    {
+      "sequence": 27,
+      "elapsed_s": 54.0,
+      "environment": {
+        "temperature_c": 23.65,
+        "relative_humidity_pct": 68.06,
+        "soil_water_content_pct": 36.8,
+        "co2_ppm": 490.7
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.203,
+          "angle_deg": 33.057,
+          "angular_velocity_rad_s": 0.1259779,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001587042
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7923,
+          "angle_deg": 262.0614,
+          "angular_velocity_rad_s": 0.0829695,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000413036
+        }
+      }
+    },
+    {
+      "sequence": 28,
+      "elapsed_s": 56.0,
+      "environment": {
+        "temperature_c": 23.65,
+        "relative_humidity_pct": 67.9,
+        "soil_water_content_pct": 36.83,
+        "co2_ppm": 490.6
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1936,
+          "angle_deg": 47.4366,
+          "angular_velocity_rad_s": 0.1249935,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001562337
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7864,
+          "angle_deg": 271.5336,
+          "angular_velocity_rad_s": 0.0823516,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000406907
+        }
+      }
+    },
+    {
+      "sequence": 29,
+      "elapsed_s": 58.0,
+      "environment": {
+        "temperature_c": 23.66,
+        "relative_humidity_pct": 67.79,
+        "soil_water_content_pct": 36.82,
+        "co2_ppm": 492.5
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1946,
+          "angle_deg": 61.7658,
+          "angular_velocity_rad_s": 0.1250982,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001564956
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7862,
+          "angle_deg": 280.9692,
+          "angular_velocity_rad_s": 0.0823307,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.0004067
+        }
+      }
+    },
+    {
+      "sequence": 30,
+      "elapsed_s": 60.0,
+      "environment": {
+        "temperature_c": 23.65,
+        "relative_humidity_pct": 67.7,
+        "soil_water_content_pct": 36.81,
+        "co2_ppm": 491.7
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1936,
+          "angle_deg": 76.095,
+          "angular_velocity_rad_s": 0.1249935,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001562337
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7854,
+          "angle_deg": 290.3988,
+          "angular_velocity_rad_s": 0.0822469,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000405873
+        }
+      }
+    },
+    {
+      "sequence": 31,
+      "elapsed_s": 62.0,
+      "environment": {
+        "temperature_c": 23.67,
+        "relative_humidity_pct": 67.79,
+        "soil_water_content_pct": 36.8,
+        "co2_ppm": 493.5
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1918,
+          "angle_deg": 90.4074,
+          "angular_velocity_rad_s": 0.124805,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001557629
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7842,
+          "angle_deg": 299.8164,
+          "angular_velocity_rad_s": 0.0821212,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000404634
+        }
+      }
+    },
+    {
+      "sequence": 32,
+      "elapsed_s": 64.0,
+      "environment": {
+        "temperature_c": 23.66,
+        "relative_humidity_pct": 68.08,
+        "soil_water_content_pct": 36.73,
+        "co2_ppm": 493.2
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1915,
+          "angle_deg": 104.7072,
+          "angular_velocity_rad_s": 0.1247736,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001556845
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7818,
+          "angle_deg": 309.2124,
+          "angular_velocity_rad_s": 0.0818699,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000402161
+        }
+      }
+    },
+    {
+      "sequence": 33,
+      "elapsed_s": 66.0,
+      "environment": {
+        "temperature_c": 23.71,
+        "relative_humidity_pct": 67.85,
+        "soil_water_content_pct": 36.87,
+        "co2_ppm": 491.7
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1924,
+          "angle_deg": 119.0106,
+          "angular_velocity_rad_s": 0.1248678,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001559198
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7801,
+          "angle_deg": 318.5838,
+          "angular_velocity_rad_s": 0.0816919,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000400414
+        }
+      }
+    },
+    {
+      "sequence": 34,
+      "elapsed_s": 68.0,
+      "environment": {
+        "temperature_c": 23.65,
+        "relative_humidity_pct": 67.86,
+        "soil_water_content_pct": 36.78,
+        "co2_ppm": 492.8
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1809,
+          "angle_deg": 133.2504,
+          "angular_velocity_rad_s": 0.1236636,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001529268
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.79,
+          "angle_deg": 328.0044,
+          "angular_velocity_rad_s": 0.0827286,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000410641
+        }
+      }
+    },
+    {
+      "sequence": 35,
+      "elapsed_s": 70.0,
+      "environment": {
+        "temperature_c": 23.67,
+        "relative_humidity_pct": 68.02,
+        "soil_water_content_pct": 36.75,
+        "co2_ppm": 493.2
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2004,
+          "angle_deg": 147.5382,
+          "angular_velocity_rad_s": 0.1257056,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.00158019
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7788,
+          "angle_deg": 337.4172,
+          "angular_velocity_rad_s": 0.0815557,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.00039908
+        }
+      }
+    },
+    {
+      "sequence": 36,
+      "elapsed_s": 72.0,
+      "environment": {
+        "temperature_c": 23.64,
+        "relative_humidity_pct": 67.79,
+        "soil_water_content_pct": 36.81,
+        "co2_ppm": 494.0
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1915,
+          "angle_deg": 161.8896,
+          "angular_velocity_rad_s": 0.1247736,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001556845
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7817,
+          "angle_deg": 346.7802,
+          "angular_velocity_rad_s": 0.0818594,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000402058
+        }
+      }
+    },
+    {
+      "sequence": 37,
+      "elapsed_s": 74.0,
+      "environment": {
+        "temperature_c": 23.64,
+        "relative_humidity_pct": 67.81,
+        "soil_water_content_pct": 36.83,
+        "co2_ppm": 493.8
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1773,
+          "angle_deg": 176.1024,
+          "angular_velocity_rad_s": 0.1232866,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001519958
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7833,
+          "angle_deg": 356.1702,
+          "angular_velocity_rad_s": 0.082027,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000403706
+        }
+      }
+    },
+    {
+      "sequence": 38,
+      "elapsed_s": 76.0,
+      "environment": {
+        "temperature_c": 23.72,
+        "relative_humidity_pct": 68.06,
+        "soil_water_content_pct": 36.81,
+        "co2_ppm": 493.7
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1792,
+          "angle_deg": 190.2414,
+          "angular_velocity_rad_s": 0.1234855,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001524868
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7809,
+          "angle_deg": 5.5554,
+          "angular_velocity_rad_s": 0.0817757,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000401235
+        }
+      }
+    },
+    {
+      "sequence": 39,
+      "elapsed_s": 78.0,
+      "environment": {
+        "temperature_c": 23.69,
+        "relative_humidity_pct": 67.9,
+        "soil_water_content_pct": 36.81,
+        "co2_ppm": 492.7
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1787,
+          "angle_deg": 204.3888,
+          "angular_velocity_rad_s": 0.1234332,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001523575
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7822,
+          "angle_deg": 14.934,
+          "angular_velocity_rad_s": 0.0819118,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000402573
+        }
+      }
+    },
+    {
+      "sequence": 40,
+      "elapsed_s": 80.0,
+      "environment": {
+        "temperature_c": 23.67,
+        "relative_humidity_pct": 67.91,
+        "soil_water_content_pct": 36.71,
+        "co2_ppm": 493.1
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1844,
+          "angle_deg": 218.5674,
+          "angular_velocity_rad_s": 0.1240301,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001538346
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7927,
+          "angle_deg": 24.3834,
+          "angular_velocity_rad_s": 0.0830113,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000413453
+        }
+      }
+    },
+    {
+      "sequence": 41,
+      "elapsed_s": 82.0,
+      "environment": {
+        "temperature_c": 23.7,
+        "relative_humidity_pct": 67.94,
+        "soil_water_content_pct": 36.77,
+        "co2_ppm": 492.7
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1795,
+          "angle_deg": 232.7508,
+          "angular_velocity_rad_s": 0.123517,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001525644
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7941,
+          "angle_deg": 33.9042,
+          "angular_velocity_rad_s": 0.083158,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000414915
+        }
+      }
+    },
+    {
+      "sequence": 42,
+      "elapsed_s": 84.0,
+      "environment": {
+        "temperature_c": 23.73,
+        "relative_humidity_pct": 67.89,
+        "soil_water_content_pct": 36.9,
+        "co2_ppm": 493.9
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1845,
+          "angle_deg": 246.9348,
+          "angular_velocity_rad_s": 0.1240405,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001538606
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7908,
+          "angle_deg": 43.4136,
+          "angular_velocity_rad_s": 0.0828124,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000411473
+        }
+      }
+    },
+    {
+      "sequence": 43,
+      "elapsed_s": 86.0,
+      "environment": {
+        "temperature_c": 23.7,
+        "relative_humidity_pct": 68.07,
+        "soil_water_content_pct": 36.84,
+        "co2_ppm": 492.0
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1804,
+          "angle_deg": 261.1242,
+          "angular_velocity_rad_s": 0.1236112,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001527973
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.793,
+          "angle_deg": 52.9164,
+          "angular_velocity_rad_s": 0.0830428,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000413766
+        }
+      }
+    },
+    {
+      "sequence": 44,
+      "elapsed_s": 88.0,
+      "environment": {
+        "temperature_c": 23.73,
+        "relative_humidity_pct": 67.7,
+        "soil_water_content_pct": 36.71,
+        "co2_ppm": 491.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.182,
+          "angle_deg": 275.2986,
+          "angular_velocity_rad_s": 0.1237788,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001532118
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7927,
+          "angle_deg": 62.4306,
+          "angular_velocity_rad_s": 0.0830113,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000413453
+        }
+      }
+    },
+    {
+      "sequence": 45,
+      "elapsed_s": 90.0,
+      "environment": {
+        "temperature_c": 23.72,
+        "relative_humidity_pct": 67.76,
+        "soil_water_content_pct": 36.74,
+        "co2_ppm": 491.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1841,
+          "angle_deg": 289.4952,
+          "angular_velocity_rad_s": 0.1239987,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001537567
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7965,
+          "angle_deg": 71.9658,
+          "angular_velocity_rad_s": 0.0834093,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000417427
+        }
+      }
+    },
+    {
+      "sequence": 46,
+      "elapsed_s": 92.0,
+      "environment": {
+        "temperature_c": 23.74,
+        "relative_humidity_pct": 67.91,
+        "soil_water_content_pct": 36.78,
+        "co2_ppm": 496.6
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1829,
+          "angle_deg": 303.6972,
+          "angular_velocity_rad_s": 0.123873,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001534452
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7943,
+          "angle_deg": 81.5106,
+          "angular_velocity_rad_s": 0.0831789,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000415124
+        }
+      }
+    },
+    {
+      "sequence": 47,
+      "elapsed_s": 94.0,
+      "environment": {
+        "temperature_c": 23.7,
+        "relative_humidity_pct": 67.77,
+        "soil_water_content_pct": 36.71,
+        "co2_ppm": 494.9
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1853,
+          "angle_deg": 317.9064,
+          "angular_velocity_rad_s": 0.1241243,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001540685
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7975,
+          "angle_deg": 91.0614,
+          "angular_velocity_rad_s": 0.083514,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000418475
+        }
+      }
+    },
+    {
+      "sequence": 48,
+      "elapsed_s": 96.0,
+      "environment": {
+        "temperature_c": 23.7,
+        "relative_humidity_pct": 67.86,
+        "soil_water_content_pct": 36.85,
+        "co2_ppm": 494.9
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1833,
+          "angle_deg": 332.118,
+          "angular_velocity_rad_s": 0.1239149,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.00153549
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7985,
+          "angle_deg": 100.6374,
+          "angular_velocity_rad_s": 0.0836187,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000419525
+        }
+      }
+    },
+    {
+      "sequence": 49,
+      "elapsed_s": 98.0,
+      "environment": {
+        "temperature_c": 23.72,
+        "relative_humidity_pct": 67.7,
+        "soil_water_content_pct": 36.78,
+        "co2_ppm": 495.1
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.194,
+          "angle_deg": 346.3818,
+          "angular_velocity_rad_s": 0.1250354,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001563385
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8067,
+          "angle_deg": 110.2686,
+          "angular_velocity_rad_s": 0.0844774,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000428186
+        }
+      }
+    },
+    {
+      "sequence": 50,
+      "elapsed_s": 100.0,
+      "environment": {
+        "temperature_c": 23.75,
+        "relative_humidity_pct": 67.75,
+        "soil_water_content_pct": 36.81,
+        "co2_ppm": 493.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1893,
+          "angle_deg": 0.6816,
+          "angular_velocity_rad_s": 0.1245432,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001551101
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8065,
+          "angle_deg": 119.9478,
+          "angular_velocity_rad_s": 0.0844565,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000427974
+        }
+      }
+    },
+    {
+      "sequence": 51,
+      "elapsed_s": 102.0,
+      "environment": {
+        "temperature_c": 23.71,
+        "relative_humidity_pct": 68.02,
+        "soil_water_content_pct": 36.8,
+        "co2_ppm": 492.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1918,
+          "angle_deg": 14.9682,
+          "angular_velocity_rad_s": 0.124805,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001557629
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8051,
+          "angle_deg": 129.6174,
+          "angular_velocity_rad_s": 0.0843099,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000426489
+        }
+      }
+    },
+    {
+      "sequence": 52,
+      "elapsed_s": 104.0,
+      "environment": {
+        "temperature_c": 23.73,
+        "relative_humidity_pct": 67.86,
+        "soil_water_content_pct": 36.8,
+        "co2_ppm": 492.3
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1867,
+          "angle_deg": 29.2392,
+          "angular_velocity_rad_s": 0.1242709,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001544326
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8116,
+          "angle_deg": 139.3176,
+          "angular_velocity_rad_s": 0.0849906,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000433404
+        }
+      }
+    },
+    {
+      "sequence": 53,
+      "elapsed_s": 106.0,
+      "environment": {
+        "temperature_c": 23.76,
+        "relative_humidity_pct": 68.0,
+        "soil_water_content_pct": 36.85,
+        "co2_ppm": 492.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1962,
+          "angle_deg": 43.5366,
+          "angular_velocity_rad_s": 0.1252658,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001569151
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8026,
+          "angle_deg": 149.0028,
+          "angular_velocity_rad_s": 0.0840481,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000423845
+        }
+      }
+    },
+    {
+      "sequence": 54,
+      "elapsed_s": 108.0,
+      "environment": {
+        "temperature_c": 23.77,
+        "relative_humidity_pct": 67.83,
+        "soil_water_content_pct": 36.74,
+        "co2_ppm": 498.6
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1975,
+          "angle_deg": 57.8988,
+          "angular_velocity_rad_s": 0.1254019,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001572564
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8043,
+          "angle_deg": 158.6442,
+          "angular_velocity_rad_s": 0.0842261,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000425642
+        }
+      }
+    },
+    {
+      "sequence": 55,
+      "elapsed_s": 110.0,
+      "environment": {
+        "temperature_c": 23.74,
+        "relative_humidity_pct": 67.73,
+        "soil_water_content_pct": 36.79,
+        "co2_ppm": 495.0
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2024,
+          "angle_deg": 72.2982,
+          "angular_velocity_rad_s": 0.125915,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.00158546
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8076,
+          "angle_deg": 168.3156,
+          "angular_velocity_rad_s": 0.0845717,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000429142
+        }
+      }
+    },
+    {
+      "sequence": 56,
+      "elapsed_s": 112.0,
+      "environment": {
+        "temperature_c": 23.74,
+        "relative_humidity_pct": 67.98,
+        "soil_water_content_pct": 36.75,
+        "co2_ppm": 496.1
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1997,
+          "angle_deg": 86.7108,
+          "angular_velocity_rad_s": 0.1256323,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001578347
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8118,
+          "angle_deg": 178.032,
+          "angular_velocity_rad_s": 0.0850115,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000433617
+        }
+      }
+    },
+    {
+      "sequence": 57,
+      "elapsed_s": 114.0,
+      "environment": {
+        "temperature_c": 23.75,
+        "relative_humidity_pct": 67.8,
+        "soil_water_content_pct": 36.75,
+        "co2_ppm": 498.5
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2041,
+          "angle_deg": 101.1336,
+          "angular_velocity_rad_s": 0.1260931,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001589946
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8149,
+          "angle_deg": 187.7922,
+          "angular_velocity_rad_s": 0.0853361,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000436935
+        }
+      }
+    },
+    {
+      "sequence": 58,
+      "elapsed_s": 116.0,
+      "environment": {
+        "temperature_c": 23.72,
+        "relative_humidity_pct": 67.71,
+        "soil_water_content_pct": 36.83,
+        "co2_ppm": 495.8
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2047,
+          "angle_deg": 115.5864,
+          "angular_velocity_rad_s": 0.1261559,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001591531
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8158,
+          "angle_deg": 197.5764,
+          "angular_velocity_rad_s": 0.0854304,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000437901
+        }
+      }
+    },
+    {
+      "sequence": 59,
+      "elapsed_s": 118.0,
+      "environment": {
+        "temperature_c": 23.76,
+        "relative_humidity_pct": 67.77,
+        "soil_water_content_pct": 36.81,
+        "co2_ppm": 495.8
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2082,
+          "angle_deg": 130.0638,
+          "angular_velocity_rad_s": 0.1265224,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001600792
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8199,
+          "angle_deg": 207.3906,
+          "angular_velocity_rad_s": 0.0858597,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000442314
+        }
+      }
+    },
+    {
+      "sequence": 60,
+      "elapsed_s": 120.0,
+      "environment": {
+        "temperature_c": 23.74,
+        "relative_humidity_pct": 67.69,
+        "soil_water_content_pct": 36.75,
+        "co2_ppm": 495.1
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2028,
+          "angle_deg": 144.5298,
+          "angular_velocity_rad_s": 0.1259569,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001586515
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8211,
+          "angle_deg": 217.2366,
+          "angular_velocity_rad_s": 0.0859854,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000443609
+        }
+      }
+    },
+    {
+      "sequence": 61,
+      "elapsed_s": 122.0,
+      "environment": {
+        "temperature_c": 23.74,
+        "relative_humidity_pct": 67.92,
+        "soil_water_content_pct": 36.86,
+        "co2_ppm": 496.3
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2024,
+          "angle_deg": 158.961,
+          "angular_velocity_rad_s": 0.125915,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.00158546
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8164,
+          "angle_deg": 227.0616,
+          "angular_velocity_rad_s": 0.0854932,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000438545
+        }
+      }
+    },
+    {
+      "sequence": 62,
+      "elapsed_s": 124.0,
+      "environment": {
+        "temperature_c": 23.74,
+        "relative_humidity_pct": 67.61,
+        "soil_water_content_pct": 36.77,
+        "co2_ppm": 496.8
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2084,
+          "angle_deg": 173.4258,
+          "angular_velocity_rad_s": 0.1265434,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001601322
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8149,
+          "angle_deg": 236.8494,
+          "angular_velocity_rad_s": 0.0853361,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000436935
+        }
+      }
+    },
+    {
+      "sequence": 63,
+      "elapsed_s": 126.0,
+      "environment": {
+        "temperature_c": 23.73,
+        "relative_humidity_pct": 67.93,
+        "soil_water_content_pct": 36.78,
+        "co2_ppm": 495.2
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2103,
+          "angle_deg": 187.938,
+          "angular_velocity_rad_s": 0.1267423,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001606362
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8216,
+          "angle_deg": 246.6684,
+          "angular_velocity_rad_s": 0.0860378,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.00044415
+        }
+      }
+    },
+    {
+      "sequence": 64,
+      "elapsed_s": 128.0,
+      "environment": {
+        "temperature_c": 23.73,
+        "relative_humidity_pct": 67.8,
+        "soil_water_content_pct": 36.81,
+        "co2_ppm": 497.6
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2189,
+          "angle_deg": 202.5132,
+          "angular_velocity_rad_s": 0.1276429,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001629271
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8152,
+          "angle_deg": 256.4892,
+          "angular_velocity_rad_s": 0.0853675,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000437257
+        }
+      }
+    },
+    {
+      "sequence": 65,
+      "elapsed_s": 130.0,
+      "environment": {
+        "temperature_c": 23.78,
+        "relative_humidity_pct": 67.66,
+        "soil_water_content_pct": 36.77,
+        "co2_ppm": 498.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2178,
+          "angle_deg": 217.1334,
+          "angular_velocity_rad_s": 0.1275277,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001626332
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8168,
+          "angle_deg": 266.2812,
+          "angular_velocity_rad_s": 0.0855351,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000438975
+        }
+      }
+    },
+    {
+      "sequence": 66,
+      "elapsed_s": 132.0,
+      "environment": {
+        "temperature_c": 23.72,
+        "relative_humidity_pct": 67.79,
+        "soil_water_content_pct": 36.76,
+        "co2_ppm": 495.2
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.213,
+          "angle_deg": 231.7182,
+          "angular_velocity_rad_s": 0.1270251,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001613537
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.817,
+          "angle_deg": 276.084,
+          "angular_velocity_rad_s": 0.085556,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.00043919
+        }
+      }
+    },
+    {
+      "sequence": 67,
+      "elapsed_s": 134.0,
+      "environment": {
+        "temperature_c": 23.7,
+        "relative_humidity_pct": 67.76,
+        "soil_water_content_pct": 36.79,
+        "co2_ppm": 495.8
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2207,
+          "angle_deg": 246.3204,
+          "angular_velocity_rad_s": 0.1278314,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001634087
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8174,
+          "angle_deg": 285.8904,
+          "angular_velocity_rad_s": 0.0855979,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.00043962
+        }
+      }
+    },
+    {
+      "sequence": 68,
+      "elapsed_s": 136.0,
+      "environment": {
+        "temperature_c": 23.73,
+        "relative_humidity_pct": 67.65,
+        "soil_water_content_pct": 36.8,
+        "co2_ppm": 494.5
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2159,
+          "angle_deg": 260.94,
+          "angular_velocity_rad_s": 0.1273288,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001621261
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8112,
+          "angle_deg": 295.662,
+          "angular_velocity_rad_s": 0.0849487,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000432977
+        }
+      }
+    },
+    {
+      "sequence": 69,
+      "elapsed_s": 138.0,
+      "environment": {
+        "temperature_c": 23.75,
+        "relative_humidity_pct": 67.73,
+        "soil_water_content_pct": 36.78,
+        "co2_ppm": 498.5
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2186,
+          "angle_deg": 275.547,
+          "angular_velocity_rad_s": 0.1276115,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001628469
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8111,
+          "angle_deg": 305.3958,
+          "angular_velocity_rad_s": 0.0849382,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.00043287
+        }
+      }
+    },
+    {
+      "sequence": 70,
+      "elapsed_s": 140.0,
+      "environment": {
+        "temperature_c": 23.72,
+        "relative_humidity_pct": 67.78,
+        "soil_water_content_pct": 36.8,
+        "co2_ppm": 499.0
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.215,
+          "angle_deg": 290.1486,
+          "angular_velocity_rad_s": 0.1272345,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001618862
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.811,
+          "angle_deg": 315.1284,
+          "angular_velocity_rad_s": 0.0849277,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000432763
+        }
+      }
+    },
+    {
+      "sequence": 71,
+      "elapsed_s": 142.0,
+      "environment": {
+        "temperature_c": 23.75,
+        "relative_humidity_pct": 67.69,
+        "soil_water_content_pct": 36.78,
+        "co2_ppm": 494.3
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2213,
+          "angle_deg": 304.7664,
+          "angular_velocity_rad_s": 0.1278942,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001635694
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8118,
+          "angle_deg": 324.8652,
+          "angular_velocity_rad_s": 0.0850115,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000433617
+        }
+      }
+    },
+    {
+      "sequence": 72,
+      "elapsed_s": 144.0,
+      "environment": {
+        "temperature_c": 23.78,
+        "relative_humidity_pct": 67.91,
+        "soil_water_content_pct": 36.77,
+        "co2_ppm": 496.8
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2178,
+          "angle_deg": 319.401,
+          "angular_velocity_rad_s": 0.1275277,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001626332
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8152,
+          "angle_deg": 334.6272,
+          "angular_velocity_rad_s": 0.0853675,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000437257
+        }
+      }
+    },
+    {
+      "sequence": 73,
+      "elapsed_s": 146.0,
+      "environment": {
+        "temperature_c": 23.71,
+        "relative_humidity_pct": 67.73,
+        "soil_water_content_pct": 36.73,
+        "co2_ppm": 493.1
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2093,
+          "angle_deg": 333.9636,
+          "angular_velocity_rad_s": 0.1266376,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001603708
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8,
+          "angle_deg": 344.3184,
+          "angular_velocity_rad_s": 0.0837758,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000421103
+        }
+      }
+    },
+    {
+      "sequence": 74,
+      "elapsed_s": 148.0,
+      "environment": {
+        "temperature_c": 23.78,
+        "relative_humidity_pct": 67.58,
+        "soil_water_content_pct": 36.77,
+        "co2_ppm": 495.2
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2192,
+          "angle_deg": 348.5346,
+          "angular_velocity_rad_s": 0.1276743,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001630073
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7992,
+          "angle_deg": 353.9136,
+          "angular_velocity_rad_s": 0.083692,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000420261
+        }
+      }
+    },
+    {
+      "sequence": 75,
+      "elapsed_s": 150.0,
+      "environment": {
+        "temperature_c": 23.78,
+        "relative_humidity_pct": 67.56,
+        "soil_water_content_pct": 36.75,
+        "co2_ppm": 497.2
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2161,
+          "angle_deg": 3.1464,
+          "angular_velocity_rad_s": 0.1273497,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001621794
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8073,
+          "angle_deg": 3.5526,
+          "angular_velocity_rad_s": 0.0845403,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000428823
+        }
+      }
+    },
+    {
+      "sequence": 76,
+      "elapsed_s": 152.0,
+      "environment": {
+        "temperature_c": 23.75,
+        "relative_humidity_pct": 67.53,
+        "soil_water_content_pct": 36.76,
+        "co2_ppm": 496.1
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2179,
+          "angle_deg": 17.7504,
+          "angular_velocity_rad_s": 0.1275382,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001626599
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8012,
+          "angle_deg": 13.2036,
+          "angular_velocity_rad_s": 0.0839015,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000422367
+        }
+      }
+    },
+    {
+      "sequence": 77,
+      "elapsed_s": 154.0,
+      "environment": {
+        "temperature_c": 23.74,
+        "relative_humidity_pct": 67.73,
+        "soil_water_content_pct": 36.76,
+        "co2_ppm": 496.8
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2145,
+          "angle_deg": 32.3448,
+          "angular_velocity_rad_s": 0.1271821,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.00161753
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8038,
+          "angle_deg": 22.8336,
+          "angular_velocity_rad_s": 0.0841737,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000425113
+        }
+      }
+    },
+    {
+      "sequence": 78,
+      "elapsed_s": 156.0,
+      "environment": {
+        "temperature_c": 23.74,
+        "relative_humidity_pct": 67.6,
+        "soil_water_content_pct": 36.74,
+        "co2_ppm": 498.0
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.21,
+          "angle_deg": 46.8918,
+          "angular_velocity_rad_s": 0.1267109,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001605565
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7971,
+          "angle_deg": 32.439,
+          "angular_velocity_rad_s": 0.0834721,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000418056
+        }
+      }
+    },
+    {
+      "sequence": 79,
+      "elapsed_s": 158.0,
+      "environment": {
+        "temperature_c": 23.7,
+        "relative_humidity_pct": 67.73,
+        "soil_water_content_pct": 36.73,
+        "co2_ppm": 495.8
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2151,
+          "angle_deg": 61.4424,
+          "angular_velocity_rad_s": 0.127245,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001619128
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7884,
+          "angle_deg": 41.952,
+          "angular_velocity_rad_s": 0.0825611,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.00040898
+        }
+      }
+    },
+    {
+      "sequence": 80,
+      "elapsed_s": 160.0,
+      "environment": {
+        "temperature_c": 23.74,
+        "relative_humidity_pct": 67.62,
+        "soil_water_content_pct": 36.74,
+        "co2_ppm": 499.0
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2152,
+          "angle_deg": 76.0242,
+          "angular_velocity_rad_s": 0.1272554,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001619395
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7841,
+          "angle_deg": 51.387,
+          "angular_velocity_rad_s": 0.0821108,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000404531
+        }
+      }
+    },
+    {
+      "sequence": 81,
+      "elapsed_s": 162.0,
+      "environment": {
+        "temperature_c": 23.71,
+        "relative_humidity_pct": 67.69,
+        "soil_water_content_pct": 36.73,
+        "co2_ppm": 496.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2079,
+          "angle_deg": 90.5628,
+          "angular_velocity_rad_s": 0.126491,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001599997
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.793,
+          "angle_deg": 60.8496,
+          "angular_velocity_rad_s": 0.0830428,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000413766
+        }
+      }
+    },
+    {
+      "sequence": 82,
+      "elapsed_s": 164.0,
+      "environment": {
+        "temperature_c": 23.74,
+        "relative_humidity_pct": 67.6,
+        "soil_water_content_pct": 36.75,
+        "co2_ppm": 498.9
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2036,
+          "angle_deg": 105.0318,
+          "angular_velocity_rad_s": 0.1260407,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001588626
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.79,
+          "angle_deg": 70.3476,
+          "angular_velocity_rad_s": 0.0827286,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000410641
+        }
+      }
+    },
+    {
+      "sequence": 83,
+      "elapsed_s": 166.0,
+      "environment": {
+        "temperature_c": 23.73,
+        "relative_humidity_pct": 67.6,
+        "soil_water_content_pct": 36.77,
+        "co2_ppm": 496.7
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1996,
+          "angle_deg": 119.451,
+          "angular_velocity_rad_s": 0.1256218,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001578084
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7903,
+          "angle_deg": 79.8294,
+          "angular_velocity_rad_s": 0.08276,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000410953
+        }
+      }
+    },
+    {
+      "sequence": 84,
+      "elapsed_s": 168.0,
+      "environment": {
+        "temperature_c": 23.77,
+        "relative_humidity_pct": 67.6,
+        "soil_water_content_pct": 36.8,
+        "co2_ppm": 498.2
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2054,
+          "angle_deg": 133.881,
+          "angular_velocity_rad_s": 0.1262292,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001593381
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.787,
+          "angle_deg": 89.2932,
+          "angular_velocity_rad_s": 0.0824144,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000407528
+        }
+      }
+    },
+    {
+      "sequence": 85,
+      "elapsed_s": 170.0,
+      "environment": {
+        "temperature_c": 23.74,
+        "relative_humidity_pct": 67.65,
+        "soil_water_content_pct": 36.78,
+        "co2_ppm": 495.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1997,
+          "angle_deg": 148.3116,
+          "angular_velocity_rad_s": 0.1256323,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001578347
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7771,
+          "angle_deg": 98.6778,
+          "angular_velocity_rad_s": 0.0813777,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.00039734
+        }
+      }
+    },
+    {
+      "sequence": 86,
+      "elapsed_s": 172.0,
+      "environment": {
+        "temperature_c": 23.74,
+        "relative_humidity_pct": 67.59,
+        "soil_water_content_pct": 36.82,
+        "co2_ppm": 497.1
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2014,
+          "angle_deg": 162.7182,
+          "angular_velocity_rad_s": 0.1258103,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001582824
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7837,
+          "angle_deg": 108.0426,
+          "angular_velocity_rad_s": 0.0820689,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000404118
+        }
+      }
+    },
+    {
+      "sequence": 87,
+      "elapsed_s": 174.0,
+      "environment": {
+        "temperature_c": 23.71,
+        "relative_humidity_pct": 67.4,
+        "soil_water_content_pct": 36.74,
+        "co2_ppm": 494.8
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1982,
+          "angle_deg": 177.1158,
+          "angular_velocity_rad_s": 0.1254752,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001574403
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7821,
+          "angle_deg": 117.4374,
+          "angular_velocity_rad_s": 0.0819013,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.00040247
+        }
+      }
+    },
+    {
+      "sequence": 88,
+      "elapsed_s": 176.0,
+      "environment": {
+        "temperature_c": 23.75,
+        "relative_humidity_pct": 67.54,
+        "soil_water_content_pct": 36.81,
+        "co2_ppm": 498.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1912,
+          "angle_deg": 191.4522,
+          "angular_velocity_rad_s": 0.1247422,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001556061
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7813,
+          "angle_deg": 126.8178,
+          "angular_velocity_rad_s": 0.0818175,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000401647
+        }
+      }
+    },
+    {
+      "sequence": 89,
+      "elapsed_s": 178.0,
+      "environment": {
+        "temperature_c": 23.72,
+        "relative_humidity_pct": 67.36,
+        "soil_water_content_pct": 36.8,
+        "co2_ppm": 498.5
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1919,
+          "angle_deg": 205.7508,
+          "angular_velocity_rad_s": 0.1248155,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.00155789
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7801,
+          "angle_deg": 136.1862,
+          "angular_velocity_rad_s": 0.0816919,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000400414
+        }
+      }
+    },
+    {
+      "sequence": 90,
+      "elapsed_s": 180.0,
+      "environment": {
+        "temperature_c": 23.75,
+        "relative_humidity_pct": 67.27,
+        "soil_water_content_pct": 36.78,
+        "co2_ppm": 496.9
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1879,
+          "angle_deg": 220.0296,
+          "angular_velocity_rad_s": 0.1243966,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001547451
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7876,
+          "angle_deg": 145.5924,
+          "angular_velocity_rad_s": 0.0824773,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.00040815
+        }
+      }
+    },
+    {
+      "sequence": 91,
+      "elapsed_s": 182.0,
+      "environment": {
+        "temperature_c": 23.75,
+        "relative_humidity_pct": 67.47,
+        "soil_water_content_pct": 36.77,
+        "co2_ppm": 496.0
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1865,
+          "angle_deg": 234.276,
+          "angular_velocity_rad_s": 0.12425,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001543806
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7769,
+          "angle_deg": 154.9794,
+          "angular_velocity_rad_s": 0.0813568,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000397136
+        }
+      }
+    },
+    {
+      "sequence": 92,
+      "elapsed_s": 184.0,
+      "environment": {
+        "temperature_c": 23.76,
+        "relative_humidity_pct": 67.59,
+        "soil_water_content_pct": 36.8,
+        "co2_ppm": 494.9
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1954,
+          "angle_deg": 248.5674,
+          "angular_velocity_rad_s": 0.125182,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001567053
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7904,
+          "angle_deg": 164.3832,
+          "angular_velocity_rad_s": 0.0827705,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000411057
+        }
+      }
+    },
+    {
+      "sequence": 93,
+      "elapsed_s": 186.0,
+      "environment": {
+        "temperature_c": 23.72,
+        "relative_humidity_pct": 67.38,
+        "soil_water_content_pct": 36.74,
+        "co2_ppm": 497.1
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1822,
+          "angle_deg": 262.833,
+          "angular_velocity_rad_s": 0.1237997,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001532636
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7829,
+          "angle_deg": 173.823,
+          "angular_velocity_rad_s": 0.0819851,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000403293
+        }
+      }
+    },
+    {
+      "sequence": 94,
+      "elapsed_s": 188.0,
+      "environment": {
+        "temperature_c": 23.74,
+        "relative_humidity_pct": 67.31,
+        "soil_water_content_pct": 36.84,
+        "co2_ppm": 498.8
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1797,
+          "angle_deg": 277.0044,
+          "angular_velocity_rad_s": 0.1235379,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001526161
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7781,
+          "angle_deg": 183.189,
+          "angular_velocity_rad_s": 0.0814824,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000398363
+        }
+      }
+    },
+    {
+      "sequence": 95,
+      "elapsed_s": 190.0,
+      "environment": {
+        "temperature_c": 23.71,
+        "relative_humidity_pct": 67.35,
+        "soil_water_content_pct": 36.76,
+        "co2_ppm": 492.5
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1828,
+          "angle_deg": 291.1794,
+          "angular_velocity_rad_s": 0.1238625,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001534193
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.792,
+          "angle_deg": 192.6096,
+          "angular_velocity_rad_s": 0.082938,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000412723
+        }
+      }
+    },
+    {
+      "sequence": 96,
+      "elapsed_s": 192.0,
+      "environment": {
+        "temperature_c": 23.68,
+        "relative_humidity_pct": 67.41,
+        "soil_water_content_pct": 36.72,
+        "co2_ppm": 497.2
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1821,
+          "angle_deg": 305.3688,
+          "angular_velocity_rad_s": 0.1237892,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001532377
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7937,
+          "angle_deg": 202.1238,
+          "angular_velocity_rad_s": 0.0831161,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000414497
+        }
+      }
+    },
+    {
+      "sequence": 97,
+      "elapsed_s": 194.0,
+      "environment": {
+        "temperature_c": 23.71,
+        "relative_humidity_pct": 67.39,
+        "soil_water_content_pct": 36.79,
+        "co2_ppm": 495.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1771,
+          "angle_deg": 319.524,
+          "angular_velocity_rad_s": 0.1232656,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001519441
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7884,
+          "angle_deg": 211.6164,
+          "angular_velocity_rad_s": 0.0825611,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.00040898
+        }
+      }
+    },
+    {
+      "sequence": 98,
+      "elapsed_s": 196.0,
+      "environment": {
+        "temperature_c": 23.7,
+        "relative_humidity_pct": 67.43,
+        "soil_water_content_pct": 36.78,
+        "co2_ppm": 495.3
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1838,
+          "angle_deg": 333.6894,
+          "angular_velocity_rad_s": 0.1239672,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001536788
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7957,
+          "angle_deg": 221.121,
+          "angular_velocity_rad_s": 0.0833255,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000416588
+        }
+      }
+    },
+    {
+      "sequence": 99,
+      "elapsed_s": 198.0,
+      "environment": {
+        "temperature_c": 23.67,
+        "relative_humidity_pct": 67.57,
+        "soil_water_content_pct": 36.76,
+        "co2_ppm": 494.9
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1917,
+          "angle_deg": 347.9424,
+          "angular_velocity_rad_s": 0.1247945,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001557368
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.791,
+          "angle_deg": 230.6412,
+          "angular_velocity_rad_s": 0.0828333,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000411682
+        }
+      }
+    },
+    {
+      "sequence": 100,
+      "elapsed_s": 200.0,
+      "environment": {
+        "temperature_c": 23.73,
+        "relative_humidity_pct": 67.47,
+        "soil_water_content_pct": 36.71,
+        "co2_ppm": 496.1
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.18,
+          "angle_deg": 2.1726,
+          "angular_velocity_rad_s": 0.1235693,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001526937
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7867,
+          "angle_deg": 240.1074,
+          "angular_velocity_rad_s": 0.082383,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000407218
+        }
+      }
+    },
+    {
+      "sequence": 101,
+      "elapsed_s": 202.0,
+      "environment": {
+        "temperature_c": 23.65,
+        "relative_humidity_pct": 67.39,
+        "soil_water_content_pct": 36.79,
+        "co2_ppm": 496.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1812,
+          "angle_deg": 16.3398,
+          "angular_velocity_rad_s": 0.123695,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001530045
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7907,
+          "angle_deg": 249.5718,
+          "angular_velocity_rad_s": 0.0828019,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000411369
+        }
+      }
+    },
+    {
+      "sequence": 102,
+      "elapsed_s": 204.0,
+      "environment": {
+        "temperature_c": 23.67,
+        "relative_humidity_pct": 67.31,
+        "soil_water_content_pct": 36.73,
+        "co2_ppm": 495.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1829,
+          "angle_deg": 30.5244,
+          "angular_velocity_rad_s": 0.123873,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001534452
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7923,
+          "angle_deg": 259.0698,
+          "angular_velocity_rad_s": 0.0829695,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000413036
+        }
+      }
+    },
+    {
+      "sequence": 103,
+      "elapsed_s": 206.0,
+      "environment": {
+        "temperature_c": 23.68,
+        "relative_humidity_pct": 67.27,
+        "soil_water_content_pct": 36.77,
+        "co2_ppm": 496.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1845,
+          "angle_deg": 44.7288,
+          "angular_velocity_rad_s": 0.1240405,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001538606
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7997,
+          "angle_deg": 268.6218,
+          "angular_velocity_rad_s": 0.0837444,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000420787
+        }
+      }
+    },
+    {
+      "sequence": 104,
+      "elapsed_s": 208.0,
+      "environment": {
+        "temperature_c": 23.64,
+        "relative_humidity_pct": 67.3,
+        "soil_water_content_pct": 36.78,
+        "co2_ppm": 496.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1784,
+          "angle_deg": 58.9062,
+          "angular_velocity_rad_s": 0.1234018,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001522799
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8004,
+          "angle_deg": 278.2224,
+          "angular_velocity_rad_s": 0.0838177,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000421524
+        }
+      }
+    },
+    {
+      "sequence": 105,
+      "elapsed_s": 210.0,
+      "environment": {
+        "temperature_c": 23.71,
+        "relative_humidity_pct": 67.31,
+        "soil_water_content_pct": 36.77,
+        "co2_ppm": 496.0
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1869,
+          "angle_deg": 73.098,
+          "angular_velocity_rad_s": 0.1242919,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001544847
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8045,
+          "angle_deg": 287.8518,
+          "angular_velocity_rad_s": 0.084247,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000425854
+        }
+      }
+    },
+    {
+      "sequence": 106,
+      "elapsed_s": 212.0,
+      "environment": {
+        "temperature_c": 23.68,
+        "relative_humidity_pct": 67.33,
+        "soil_water_content_pct": 36.74,
+        "co2_ppm": 495.0
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1922,
+          "angle_deg": 87.3726,
+          "angular_velocity_rad_s": 0.1248469,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001558675
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.803,
+          "angle_deg": 297.4968,
+          "angular_velocity_rad_s": 0.08409,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000424267
+        }
+      }
+    },
+    {
+      "sequence": 107,
+      "elapsed_s": 214.0,
+      "environment": {
+        "temperature_c": 23.67,
+        "relative_humidity_pct": 67.25,
+        "soil_water_content_pct": 36.8,
+        "co2_ppm": 493.8
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1924,
+          "angle_deg": 101.6802,
+          "angular_velocity_rad_s": 0.1248678,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001559198
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.802,
+          "angle_deg": 307.1268,
+          "angular_velocity_rad_s": 0.0839852,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000423211
+        }
+      }
+    },
+    {
+      "sequence": 108,
+      "elapsed_s": 216.0,
+      "environment": {
+        "temperature_c": 23.64,
+        "relative_humidity_pct": 67.31,
+        "soil_water_content_pct": 36.77,
+        "co2_ppm": 495.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1946,
+          "angle_deg": 116.0022,
+          "angular_velocity_rad_s": 0.1250982,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001564956
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8059,
+          "angle_deg": 316.7742,
+          "angular_velocity_rad_s": 0.0843937,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000427337
+        }
+      }
+    },
+    {
+      "sequence": 109,
+      "elapsed_s": 218.0,
+      "environment": {
+        "temperature_c": 23.68,
+        "relative_humidity_pct": 67.18,
+        "soil_water_content_pct": 36.81,
+        "co2_ppm": 495.8
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1942,
+          "angle_deg": 130.335,
+          "angular_velocity_rad_s": 0.1250563,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001563909
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8101,
+          "angle_deg": 326.4702,
+          "angular_velocity_rad_s": 0.0848335,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000431803
+        }
+      }
+    },
+    {
+      "sequence": 110,
+      "elapsed_s": 220.0,
+      "environment": {
+        "temperature_c": 23.64,
+        "relative_humidity_pct": 67.23,
+        "soil_water_content_pct": 36.78,
+        "co2_ppm": 494.7
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1944,
+          "angle_deg": 144.6666,
+          "angular_velocity_rad_s": 0.1250773,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001564432
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8055,
+          "angle_deg": 336.1638,
+          "angular_velocity_rad_s": 0.0843518,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000426913
+        }
+      }
+    },
+    {
+      "sequence": 111,
+      "elapsed_s": 222.0,
+      "environment": {
+        "temperature_c": 23.66,
+        "relative_humidity_pct": 67.18,
+        "soil_water_content_pct": 36.73,
+        "co2_ppm": 494.3
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1884,
+          "angle_deg": 158.9634,
+          "angular_velocity_rad_s": 0.124449,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001548754
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8153,
+          "angle_deg": 345.8886,
+          "angular_velocity_rad_s": 0.085378,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000437364
+        }
+      }
+    },
+    {
+      "sequence": 112,
+      "elapsed_s": 224.0,
+      "environment": {
+        "temperature_c": 23.67,
+        "relative_humidity_pct": 67.23,
+        "soil_water_content_pct": 36.73,
+        "co2_ppm": 493.0
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1972,
+          "angle_deg": 173.277,
+          "angular_velocity_rad_s": 0.1253705,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001571776
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8042,
+          "angle_deg": 355.6056,
+          "angular_velocity_rad_s": 0.0842156,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000425536
+        }
+      }
+    },
+    {
+      "sequence": 113,
+      "elapsed_s": 226.0,
+      "environment": {
+        "temperature_c": 23.65,
+        "relative_humidity_pct": 67.28,
+        "soil_water_content_pct": 36.76,
+        "co2_ppm": 493.5
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2005,
+          "angle_deg": 187.6632,
+          "angular_velocity_rad_s": 0.1257161,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001580453
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8164,
+          "angle_deg": 5.3292,
+          "angular_velocity_rad_s": 0.0854932,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000438545
+        }
+      }
+    },
+    {
+      "sequence": 114,
+      "elapsed_s": 228.0,
+      "environment": {
+        "temperature_c": 23.67,
+        "relative_humidity_pct": 67.21,
+        "soil_water_content_pct": 36.74,
+        "co2_ppm": 493.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2025,
+          "angle_deg": 202.0812,
+          "angular_velocity_rad_s": 0.1259255,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001585723
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8223,
+          "angle_deg": 15.1614,
+          "angular_velocity_rad_s": 0.0861111,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000444907
+        }
+      }
+    },
+    {
+      "sequence": 115,
+      "elapsed_s": 230.0,
+      "environment": {
+        "temperature_c": 23.63,
+        "relative_humidity_pct": 67.08,
+        "soil_water_content_pct": 36.74,
+        "co2_ppm": 490.8
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2051,
+          "angle_deg": 216.5268,
+          "angular_velocity_rad_s": 0.1261978,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001592588
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8114,
+          "angle_deg": 24.9636,
+          "angular_velocity_rad_s": 0.0849696,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.00043319
+        }
+      }
+    },
+    {
+      "sequence": 116,
+      "elapsed_s": 232.0,
+      "environment": {
+        "temperature_c": 23.6,
+        "relative_humidity_pct": 66.98,
+        "soil_water_content_pct": 36.73,
+        "co2_ppm": 494.6
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2005,
+          "angle_deg": 230.9604,
+          "angular_velocity_rad_s": 0.1257161,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001580453
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8104,
+          "angle_deg": 34.6944,
+          "angular_velocity_rad_s": 0.0848649,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000432123
+        }
+      }
+    },
+    {
+      "sequence": 117,
+      "elapsed_s": 234.0,
+      "environment": {
+        "temperature_c": 23.63,
+        "relative_humidity_pct": 67.13,
+        "soil_water_content_pct": 36.78,
+        "co2_ppm": 494.7
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2075,
+          "angle_deg": 245.4084,
+          "angular_velocity_rad_s": 0.1264491,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001598938
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8126,
+          "angle_deg": 44.4324,
+          "angular_velocity_rad_s": 0.0850953,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000434472
+        }
+      }
+    },
+    {
+      "sequence": 118,
+      "elapsed_s": 236.0,
+      "environment": {
+        "temperature_c": 23.62,
+        "relative_humidity_pct": 67.2,
+        "soil_water_content_pct": 36.74,
+        "co2_ppm": 491.3
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2137,
+          "angle_deg": 259.9356,
+          "angular_velocity_rad_s": 0.1270984,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001615399
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8163,
+          "angle_deg": 54.2058,
+          "angular_velocity_rad_s": 0.0854827,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000438438
+        }
+      }
+    },
+    {
+      "sequence": 119,
+      "elapsed_s": 238.0,
+      "environment": {
+        "temperature_c": 23.61,
+        "relative_humidity_pct": 67.14,
+        "soil_water_content_pct": 36.8,
+        "co2_ppm": 493.7
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2096,
+          "angle_deg": 274.4754,
+          "angular_velocity_rad_s": 0.126669,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001604504
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8207,
+          "angle_deg": 64.0278,
+          "angular_velocity_rad_s": 0.0859435,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000443177
+        }
+      }
+    },
+    {
+      "sequence": 120,
+      "elapsed_s": 240.0,
+      "environment": {
+        "temperature_c": 23.67,
+        "relative_humidity_pct": 67.26,
+        "soil_water_content_pct": 36.79,
+        "co2_ppm": 491.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2275,
+          "angle_deg": 289.098,
+          "angular_velocity_rad_s": 0.1285435,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001652343
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8129,
+          "angle_deg": 73.8294,
+          "angular_velocity_rad_s": 0.0851267,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000434793
+        }
+      }
+    },
+    {
+      "sequence": 121,
+      "elapsed_s": 242.0,
+      "environment": {
+        "temperature_c": 23.6,
+        "relative_humidity_pct": 67.04,
+        "soil_water_content_pct": 36.82,
+        "co2_ppm": 493.6
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2081,
+          "angle_deg": 303.7116,
+          "angular_velocity_rad_s": 0.1265119,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001600527
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8182,
+          "angle_deg": 83.616,
+          "angular_velocity_rad_s": 0.0856817,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000440481
+        }
+      }
+    },
+    {
+      "sequence": 122,
+      "elapsed_s": 244.0,
+      "environment": {
+        "temperature_c": 23.62,
+        "relative_humidity_pct": 67.06,
+        "soil_water_content_pct": 36.72,
+        "co2_ppm": 491.7
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2133,
+          "angle_deg": 318.24,
+          "angular_velocity_rad_s": 0.1270565,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001614335
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8165,
+          "angle_deg": 93.4242,
+          "angular_velocity_rad_s": 0.0855037,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000438653
+        }
+      }
+    },
+    {
+      "sequence": 123,
+      "elapsed_s": 246.0,
+      "environment": {
+        "temperature_c": 23.59,
+        "relative_humidity_pct": 67.15,
+        "soil_water_content_pct": 36.73,
+        "co2_ppm": 490.0
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2131,
+          "angle_deg": 332.7984,
+          "angular_velocity_rad_s": 0.1270355,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001613803
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8209,
+          "angle_deg": 103.2486,
+          "angular_velocity_rad_s": 0.0859644,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000443393
+        }
+      }
+    },
+    {
+      "sequence": 124,
+      "elapsed_s": 248.0,
+      "environment": {
+        "temperature_c": 23.58,
+        "relative_humidity_pct": 67.3,
+        "soil_water_content_pct": 36.78,
+        "co2_ppm": 490.6
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2135,
+          "angle_deg": 347.358,
+          "angular_velocity_rad_s": 0.1270774,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001614867
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8154,
+          "angle_deg": 113.0664,
+          "angular_velocity_rad_s": 0.0853885,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000437472
+        }
+      }
+    },
+    {
+      "sequence": 125,
+      "elapsed_s": 250.0,
+      "environment": {
+        "temperature_c": 23.56,
+        "relative_humidity_pct": 67.29,
+        "soil_water_content_pct": 36.73,
+        "co2_ppm": 493.2
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2233,
+          "angle_deg": 1.9788,
+          "angular_velocity_rad_s": 0.1281037,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001641055
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8127,
+          "angle_deg": 122.835,
+          "angular_velocity_rad_s": 0.0851057,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000434579
+        }
+      }
+    },
+    {
+      "sequence": 126,
+      "elapsed_s": 252.0,
+      "environment": {
+        "temperature_c": 23.56,
+        "relative_humidity_pct": 67.01,
+        "soil_water_content_pct": 36.77,
+        "co2_ppm": 493.3
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2181,
+          "angle_deg": 16.6272,
+          "angular_velocity_rad_s": 0.1275591,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001627133
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8061,
+          "angle_deg": 132.5478,
+          "angular_velocity_rad_s": 0.0844146,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000427549
+        }
+      }
+    },
+    {
+      "sequence": 127,
+      "elapsed_s": 254.0,
+      "environment": {
+        "temperature_c": 23.58,
+        "relative_humidity_pct": 66.95,
+        "soil_water_content_pct": 36.69,
+        "co2_ppm": 490.7
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2123,
+          "angle_deg": 31.2096,
+          "angular_velocity_rad_s": 0.1269518,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001611675
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8125,
+          "angle_deg": 142.2594,
+          "angular_velocity_rad_s": 0.0850848,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000434365
+        }
+      }
+    },
+    {
+      "sequence": 128,
+      "elapsed_s": 256.0,
+      "environment": {
+        "temperature_c": 23.62,
+        "relative_humidity_pct": 67.19,
+        "soil_water_content_pct": 36.74,
+        "co2_ppm": 490.9
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2207,
+          "angle_deg": 45.8076,
+          "angular_velocity_rad_s": 0.1278314,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001634087
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8126,
+          "angle_deg": 152.01,
+          "angular_velocity_rad_s": 0.0850953,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000434472
+        }
+      }
+    },
+    {
+      "sequence": 129,
+      "elapsed_s": 258.0,
+      "environment": {
+        "temperature_c": 23.56,
+        "relative_humidity_pct": 66.98,
+        "soil_water_content_pct": 36.84,
+        "co2_ppm": 491.2
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2157,
+          "angle_deg": 60.426,
+          "angular_velocity_rad_s": 0.1273078,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001620728
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8071,
+          "angle_deg": 161.7282,
+          "angular_velocity_rad_s": 0.0845193,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000428611
+        }
+      }
+    },
+    {
+      "sequence": 130,
+      "elapsed_s": 260.0,
+      "environment": {
+        "temperature_c": 23.58,
+        "relative_humidity_pct": 66.88,
+        "soil_water_content_pct": 36.75,
+        "co2_ppm": 489.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.216,
+          "angle_deg": 75.0162,
+          "angular_velocity_rad_s": 0.1273392,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001621528
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8122,
+          "angle_deg": 171.444,
+          "angular_velocity_rad_s": 0.0850534,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000434045
+        }
+      }
+    },
+    {
+      "sequence": 131,
+      "elapsed_s": 262.0,
+      "environment": {
+        "temperature_c": 23.58,
+        "relative_humidity_pct": 66.96,
+        "soil_water_content_pct": 36.73,
+        "co2_ppm": 490.5
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2207,
+          "angle_deg": 89.6364,
+          "angular_velocity_rad_s": 0.1278314,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001634087
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8005,
+          "angle_deg": 181.1202,
+          "angular_velocity_rad_s": 0.0838282,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.00042163
+        }
+      }
+    },
+    {
+      "sequence": 132,
+      "elapsed_s": 264.0,
+      "environment": {
+        "temperature_c": 23.59,
+        "relative_humidity_pct": 66.81,
+        "soil_water_content_pct": 36.75,
+        "co2_ppm": 493.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2075,
+          "angle_deg": 104.2056,
+          "angular_velocity_rad_s": 0.1264491,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001598938
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8055,
+          "angle_deg": 190.7562,
+          "angular_velocity_rad_s": 0.0843518,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000426913
+        }
+      }
+    },
+    {
+      "sequence": 133,
+      "elapsed_s": 266.0,
+      "environment": {
+        "temperature_c": 23.5,
+        "relative_humidity_pct": 66.93,
+        "soil_water_content_pct": 36.75,
+        "co2_ppm": 491.8
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2018,
+          "angle_deg": 118.6614,
+          "angular_velocity_rad_s": 0.1258522,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001583878
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7911,
+          "angle_deg": 200.3358,
+          "angular_velocity_rad_s": 0.0828438,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000411786
+        }
+      }
+    },
+    {
+      "sequence": 134,
+      "elapsed_s": 268.0,
+      "environment": {
+        "temperature_c": 23.53,
+        "relative_humidity_pct": 66.93,
+        "soil_water_content_pct": 36.73,
+        "co2_ppm": 490.0
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2084,
+          "angle_deg": 133.1226,
+          "angular_velocity_rad_s": 0.1265434,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001601322
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7952,
+          "angle_deg": 209.8536,
+          "angular_velocity_rad_s": 0.0832731,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000416065
+        }
+      }
+    },
+    {
+      "sequence": 135,
+      "elapsed_s": 270.0,
+      "environment": {
+        "temperature_c": 23.51,
+        "relative_humidity_pct": 66.93,
+        "soil_water_content_pct": 36.78,
+        "co2_ppm": 492.3
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2091,
+          "angle_deg": 147.6276,
+          "angular_velocity_rad_s": 0.1266167,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001603178
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7935,
+          "angle_deg": 219.3858,
+          "angular_velocity_rad_s": 0.0830951,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000414288
+        }
+      }
+    },
+    {
+      "sequence": 136,
+      "elapsed_s": 272.0,
+      "environment": {
+        "temperature_c": 23.53,
+        "relative_humidity_pct": 66.86,
+        "soil_water_content_pct": 36.76,
+        "co2_ppm": 487.6
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2116,
+          "angle_deg": 162.1518,
+          "angular_velocity_rad_s": 0.1268785,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001609814
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7893,
+          "angle_deg": 228.8826,
+          "angular_velocity_rad_s": 0.0826553,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000409914
+        }
+      }
+    },
+    {
+      "sequence": 137,
+      "elapsed_s": 274.0,
+      "environment": {
+        "temperature_c": 23.5,
+        "relative_humidity_pct": 66.72,
+        "soil_water_content_pct": 36.8,
+        "co2_ppm": 489.5
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.213,
+          "angle_deg": 176.6994,
+          "angular_velocity_rad_s": 0.1270251,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001613537
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7922,
+          "angle_deg": 238.3716,
+          "angular_velocity_rad_s": 0.082959,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000412932
+        }
+      }
+    },
+    {
+      "sequence": 138,
+      "elapsed_s": 276.0,
+      "environment": {
+        "temperature_c": 23.48,
+        "relative_humidity_pct": 66.76,
+        "soil_water_content_pct": 36.79,
+        "co2_ppm": 488.3
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2022,
+          "angle_deg": 191.1906,
+          "angular_velocity_rad_s": 0.1258941,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001584932
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7887,
+          "angle_deg": 247.857,
+          "angular_velocity_rad_s": 0.0825925,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000409291
+        }
+      }
+    },
+    {
+      "sequence": 139,
+      "elapsed_s": 278.0,
+      "environment": {
+        "temperature_c": 23.51,
+        "relative_humidity_pct": 66.75,
+        "soil_water_content_pct": 36.75,
+        "co2_ppm": 488.5
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1943,
+          "angle_deg": 205.5696,
+          "angular_velocity_rad_s": 0.1250668,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001564171
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7899,
+          "angle_deg": 257.3286,
+          "angular_velocity_rad_s": 0.0827181,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000410537
+        }
+      }
+    },
+    {
+      "sequence": 140,
+      "elapsed_s": 280.0,
+      "environment": {
+        "temperature_c": 23.49,
+        "relative_humidity_pct": 66.97,
+        "soil_water_content_pct": 36.72,
+        "co2_ppm": 486.7
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2075,
+          "angle_deg": 219.9804,
+          "angular_velocity_rad_s": 0.1264491,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001598938
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7802,
+          "angle_deg": 266.7492,
+          "angular_velocity_rad_s": 0.0817024,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000400516
+        }
+      }
+    },
+    {
+      "sequence": 141,
+      "elapsed_s": 282.0,
+      "environment": {
+        "temperature_c": 23.49,
+        "relative_humidity_pct": 66.88,
+        "soil_water_content_pct": 36.75,
+        "co2_ppm": 486.3
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2015,
+          "angle_deg": 234.4344,
+          "angular_velocity_rad_s": 0.1258208,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001583087
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7845,
+          "angle_deg": 276.1374,
+          "angular_velocity_rad_s": 0.0821526,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000404943
+        }
+      }
+    },
+    {
+      "sequence": 142,
+      "elapsed_s": 284.0,
+      "environment": {
+        "temperature_c": 23.53,
+        "relative_humidity_pct": 66.87,
+        "soil_water_content_pct": 36.86,
+        "co2_ppm": 486.1
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1987,
+          "angle_deg": 248.8356,
+          "angular_velocity_rad_s": 0.1255276,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001575717
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7799,
+          "angle_deg": 285.5238,
+          "angular_velocity_rad_s": 0.0816709,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000400209
+        }
+      }
+    },
+    {
+      "sequence": 143,
+      "elapsed_s": 286.0,
+      "environment": {
+        "temperature_c": 23.52,
+        "relative_humidity_pct": 66.88,
+        "soil_water_content_pct": 36.78,
+        "co2_ppm": 487.2
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1938,
+          "angle_deg": 263.1906,
+          "angular_velocity_rad_s": 0.1250144,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001562861
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7752,
+          "angle_deg": 294.8544,
+          "angular_velocity_rad_s": 0.0811788,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000395399
+        }
+      }
+    },
+    {
+      "sequence": 144,
+      "elapsed_s": 288.0,
+      "environment": {
+        "temperature_c": 23.53,
+        "relative_humidity_pct": 66.83,
+        "soil_water_content_pct": 36.75,
+        "co2_ppm": 489.5
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1978,
+          "angle_deg": 277.5402,
+          "angular_velocity_rad_s": 0.1254333,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001573352
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7866,
+          "angle_deg": 304.2252,
+          "angular_velocity_rad_s": 0.0823726,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000407114
+        }
+      }
+    },
+    {
+      "sequence": 145,
+      "elapsed_s": 290.0,
+      "environment": {
+        "temperature_c": 23.44,
+        "relative_humidity_pct": 66.7,
+        "soil_water_content_pct": 36.76,
+        "co2_ppm": 488.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1968,
+          "angle_deg": 291.9078,
+          "angular_velocity_rad_s": 0.1253286,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001570726
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7782,
+          "angle_deg": 313.614,
+          "angular_velocity_rad_s": 0.0814929,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000398466
+        }
+      }
+    },
+    {
+      "sequence": 146,
+      "elapsed_s": 292.0,
+      "environment": {
+        "temperature_c": 23.48,
+        "relative_humidity_pct": 66.98,
+        "soil_water_content_pct": 36.78,
+        "co2_ppm": 488.9
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1911,
+          "angle_deg": 306.2352,
+          "angular_velocity_rad_s": 0.1247317,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.0015558
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7851,
+          "angle_deg": 322.9938,
+          "angular_velocity_rad_s": 0.0822155,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000405563
+        }
+      }
+    },
+    {
+      "sequence": 147,
+      "elapsed_s": 294.0,
+      "environment": {
+        "temperature_c": 23.51,
+        "relative_humidity_pct": 66.75,
+        "soil_water_content_pct": 36.8,
+        "co2_ppm": 486.1
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1918,
+          "angle_deg": 320.5326,
+          "angular_velocity_rad_s": 0.124805,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001557629
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7856,
+          "angle_deg": 332.418,
+          "angular_velocity_rad_s": 0.0822678,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.00040608
+        }
+      }
+    },
+    {
+      "sequence": 148,
+      "elapsed_s": 296.0,
+      "environment": {
+        "temperature_c": 23.44,
+        "relative_humidity_pct": 66.84,
+        "soil_water_content_pct": 36.73,
+        "co2_ppm": 486.0
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1879,
+          "angle_deg": 334.8108,
+          "angular_velocity_rad_s": 0.1243966,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001547451
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.79,
+          "angle_deg": 341.8716,
+          "angular_velocity_rad_s": 0.0827286,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000410641
+        }
+      }
+    },
+    {
+      "sequence": 149,
+      "elapsed_s": 298.0,
+      "environment": {
+        "temperature_c": 23.47,
+        "relative_humidity_pct": 66.81,
+        "soil_water_content_pct": 36.73,
+        "co2_ppm": 487.0
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1818,
+          "angle_deg": 349.029,
+          "angular_velocity_rad_s": 0.1237578,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001531599
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7804,
+          "angle_deg": 351.294,
+          "angular_velocity_rad_s": 0.0817233,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000400722
+        }
+      }
+    },
+    {
+      "sequence": 150,
+      "elapsed_s": 300.0,
+      "environment": {
+        "temperature_c": 23.47,
+        "relative_humidity_pct": 66.7,
+        "soil_water_content_pct": 36.81,
+        "co2_ppm": 486.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1845,
+          "angle_deg": 3.2268,
+          "angular_velocity_rad_s": 0.1240405,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001538606
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7884,
+          "angle_deg": 0.7068,
+          "angular_velocity_rad_s": 0.0825611,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.00040898
+        }
+      }
+    },
+    {
+      "sequence": 151,
+      "elapsed_s": 302.0,
+      "environment": {
+        "temperature_c": 23.43,
+        "relative_humidity_pct": 66.54,
+        "soil_water_content_pct": 36.8,
+        "co2_ppm": 487.1
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1756,
+          "angle_deg": 17.3874,
+          "angular_velocity_rad_s": 0.1231085,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001515571
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7844,
+          "angle_deg": 10.1436,
+          "angular_velocity_rad_s": 0.0821422,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.00040484
+        }
+      }
+    },
+    {
+      "sequence": 152,
+      "elapsed_s": 304.0,
+      "environment": {
+        "temperature_c": 23.43,
+        "relative_humidity_pct": 66.85,
+        "soil_water_content_pct": 36.73,
+        "co2_ppm": 485.3
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1797,
+          "angle_deg": 31.5192,
+          "angular_velocity_rad_s": 0.1235379,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001526161
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.781,
+          "angle_deg": 19.536,
+          "angular_velocity_rad_s": 0.0817861,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000401338
+        }
+      }
+    },
+    {
+      "sequence": 153,
+      "elapsed_s": 306.0,
+      "environment": {
+        "temperature_c": 23.42,
+        "relative_humidity_pct": 66.52,
+        "soil_water_content_pct": 36.72,
+        "co2_ppm": 483.6
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1767,
+          "angle_deg": 45.6576,
+          "angular_velocity_rad_s": 0.1232237,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001518409
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7802,
+          "angle_deg": 28.9032,
+          "angular_velocity_rad_s": 0.0817024,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000400516
+        }
+      }
+    },
+    {
+      "sequence": 154,
+      "elapsed_s": 308.0,
+      "environment": {
+        "temperature_c": 23.42,
+        "relative_humidity_pct": 66.58,
+        "soil_water_content_pct": 36.71,
+        "co2_ppm": 486.5
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1821,
+          "angle_deg": 59.8104,
+          "angular_velocity_rad_s": 0.1237892,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001532377
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7862,
+          "angle_deg": 38.3016,
+          "angular_velocity_rad_s": 0.0823307,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.0004067
+        }
+      }
+    },
+    {
+      "sequence": 155,
+      "elapsed_s": 310.0,
+      "environment": {
+        "temperature_c": 23.41,
+        "relative_humidity_pct": 66.8,
+        "soil_water_content_pct": 36.76,
+        "co2_ppm": 486.2
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1717,
+          "angle_deg": 73.9332,
+          "angular_velocity_rad_s": 0.1227001,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001505532
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7868,
+          "angle_deg": 47.7396,
+          "angular_velocity_rad_s": 0.0823935,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000407321
+        }
+      }
+    },
+    {
+      "sequence": 156,
+      "elapsed_s": 312.0,
+      "environment": {
+        "temperature_c": 23.37,
+        "relative_humidity_pct": 66.58,
+        "soil_water_content_pct": 36.77,
+        "co2_ppm": 484.2
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1841,
+          "angle_deg": 88.068,
+          "angular_velocity_rad_s": 0.1239987,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001537567
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.787,
+          "angle_deg": 57.1824,
+          "angular_velocity_rad_s": 0.0824144,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000407528
+        }
+      }
+    },
+    {
+      "sequence": 157,
+      "elapsed_s": 314.0,
+      "environment": {
+        "temperature_c": 23.43,
+        "relative_humidity_pct": 66.46,
+        "soil_water_content_pct": 36.74,
+        "co2_ppm": 485.6
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1844,
+          "angle_deg": 102.279,
+          "angular_velocity_rad_s": 0.1240301,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001538346
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7924,
+          "angle_deg": 66.6588,
+          "angular_velocity_rad_s": 0.0829799,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.00041314
+        }
+      }
+    },
+    {
+      "sequence": 158,
+      "elapsed_s": 316.0,
+      "environment": {
+        "temperature_c": 23.46,
+        "relative_humidity_pct": 66.56,
+        "soil_water_content_pct": 36.74,
+        "co2_ppm": 480.6
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1898,
+          "angle_deg": 116.5242,
+          "angular_velocity_rad_s": 0.1245956,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001552405
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7933,
+          "angle_deg": 76.173,
+          "angular_velocity_rad_s": 0.0830742,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000414079
+        }
+      }
+    },
+    {
+      "sequence": 159,
+      "elapsed_s": 318.0,
+      "environment": {
+        "temperature_c": 23.38,
+        "relative_humidity_pct": 66.72,
+        "soil_water_content_pct": 36.8,
+        "co2_ppm": 484.7
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1776,
+          "angle_deg": 130.7286,
+          "angular_velocity_rad_s": 0.123318,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001520733
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.7984,
+          "angle_deg": 85.7232,
+          "angular_velocity_rad_s": 0.0836083,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.00041942
+        }
+      }
+    },
+    {
+      "sequence": 160,
+      "elapsed_s": 320.0,
+      "environment": {
+        "temperature_c": 23.38,
+        "relative_humidity_pct": 66.46,
+        "soil_water_content_pct": 36.79,
+        "co2_ppm": 481.1
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1865,
+          "angle_deg": 144.9132,
+          "angular_velocity_rad_s": 0.12425,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001543806
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8005,
+          "angle_deg": 95.3166,
+          "angular_velocity_rad_s": 0.0838282,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.00042163
+        }
+      }
+    },
+    {
+      "sequence": 161,
+      "elapsed_s": 322.0,
+      "environment": {
+        "temperature_c": 23.45,
+        "relative_humidity_pct": 66.59,
+        "soil_water_content_pct": 36.68,
+        "co2_ppm": 482.8
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1855,
+          "angle_deg": 159.1452,
+          "angular_velocity_rad_s": 0.1241453,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001541205
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8021,
+          "angle_deg": 104.9322,
+          "angular_velocity_rad_s": 0.0839957,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000423317
+        }
+      }
+    },
+    {
+      "sequence": 162,
+      "elapsed_s": 324.0,
+      "environment": {
+        "temperature_c": 23.41,
+        "relative_humidity_pct": 66.35,
+        "soil_water_content_pct": 36.74,
+        "co2_ppm": 485.3
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1927,
+          "angle_deg": 173.4144,
+          "angular_velocity_rad_s": 0.1248993,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001559982
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8101,
+          "angle_deg": 114.6054,
+          "angular_velocity_rad_s": 0.0848335,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000431803
+        }
+      }
+    },
+    {
+      "sequence": 163,
+      "elapsed_s": 326.0,
+      "environment": {
+        "temperature_c": 23.37,
+        "relative_humidity_pct": 66.65,
+        "soil_water_content_pct": 36.81,
+        "co2_ppm": 485.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1908,
+          "angle_deg": 187.7154,
+          "angular_velocity_rad_s": 0.1247003,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001555016
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.808,
+          "angle_deg": 124.314,
+          "angular_velocity_rad_s": 0.0846136,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000429567
+        }
+      }
+    },
+    {
+      "sequence": 164,
+      "elapsed_s": 328.0,
+      "environment": {
+        "temperature_c": 23.36,
+        "relative_humidity_pct": 66.38,
+        "soil_water_content_pct": 36.79,
+        "co2_ppm": 482.8
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1893,
+          "angle_deg": 201.996,
+          "angular_velocity_rad_s": 0.1245432,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001551101
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8042,
+          "angle_deg": 133.9872,
+          "angular_velocity_rad_s": 0.0842156,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000425536
+        }
+      }
+    },
+    {
+      "sequence": 165,
+      "elapsed_s": 330.0,
+      "environment": {
+        "temperature_c": 23.36,
+        "relative_humidity_pct": 66.54,
+        "soil_water_content_pct": 36.71,
+        "co2_ppm": 483.2
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1921,
+          "angle_deg": 216.2844,
+          "angular_velocity_rad_s": 0.1248364,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001558413
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8081,
+          "angle_deg": 143.661,
+          "angular_velocity_rad_s": 0.084624,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000429674
+        }
+      }
+    },
+    {
+      "sequence": 166,
+      "elapsed_s": 332.0,
+      "environment": {
+        "temperature_c": 23.35,
+        "relative_humidity_pct": 66.58,
+        "soil_water_content_pct": 36.82,
+        "co2_ppm": 482.0
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1978,
+          "angle_deg": 230.6238,
+          "angular_velocity_rad_s": 0.1254333,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001573352
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8136,
+          "angle_deg": 153.3912,
+          "angular_velocity_rad_s": 0.0852,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000435542
+        }
+      }
+    },
+    {
+      "sequence": 167,
+      "elapsed_s": 334.0,
+      "environment": {
+        "temperature_c": 23.3,
+        "relative_humidity_pct": 66.42,
+        "soil_water_content_pct": 36.73,
+        "co2_ppm": 483.8
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.1955,
+          "angle_deg": 244.9836,
+          "angular_velocity_rad_s": 0.1251925,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001567315
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8136,
+          "angle_deg": 163.1544,
+          "angular_velocity_rad_s": 0.0852,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000435542
+        }
+      }
+    },
+    {
+      "sequence": 168,
+      "elapsed_s": 336.0,
+      "environment": {
+        "temperature_c": 23.38,
+        "relative_humidity_pct": 66.39,
+        "soil_water_content_pct": 36.72,
+        "co2_ppm": 480.6
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.196,
+          "angle_deg": 259.3326,
+          "angular_velocity_rad_s": 0.1252448,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001568627
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8126,
+          "angle_deg": 172.9116,
+          "angular_velocity_rad_s": 0.0850953,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000434472
+        }
+      }
+    },
+    {
+      "sequence": 169,
+      "elapsed_s": 338.0,
+      "environment": {
+        "temperature_c": 23.36,
+        "relative_humidity_pct": 66.4,
+        "soil_water_content_pct": 36.78,
+        "co2_ppm": 483.5
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2049,
+          "angle_deg": 273.738,
+          "angular_velocity_rad_s": 0.1261768,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001592059
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8173,
+          "angle_deg": 182.691,
+          "angular_velocity_rad_s": 0.0855875,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000439513
+        }
+      }
+    },
+    {
+      "sequence": 170,
+      "elapsed_s": 340.0,
+      "environment": {
+        "temperature_c": 23.36,
+        "relative_humidity_pct": 66.53,
+        "soil_water_content_pct": 36.77,
+        "co2_ppm": 481.0
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2059,
+          "angle_deg": 288.2028,
+          "angular_velocity_rad_s": 0.1262816,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001594703
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8224,
+          "angle_deg": 192.5292,
+          "angular_velocity_rad_s": 0.0861215,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000445015
+        }
+      }
+    },
+    {
+      "sequence": 171,
+      "elapsed_s": 342.0,
+      "environment": {
+        "temperature_c": 23.4,
+        "relative_humidity_pct": 66.45,
+        "soil_water_content_pct": 36.76,
+        "co2_ppm": 482.3
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2027,
+          "angle_deg": 302.6544,
+          "angular_velocity_rad_s": 0.1259464,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001586251
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8189,
+          "angle_deg": 202.377,
+          "angular_velocity_rad_s": 0.085755,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000441235
+        }
+      }
+    },
+    {
+      "sequence": 172,
+      "elapsed_s": 344.0,
+      "environment": {
+        "temperature_c": 23.34,
+        "relative_humidity_pct": 66.42,
+        "soil_water_content_pct": 36.81,
+        "co2_ppm": 481.7
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2049,
+          "angle_deg": 317.1,
+          "angular_velocity_rad_s": 0.1261768,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001592059
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8207,
+          "angle_deg": 212.2146,
+          "angular_velocity_rad_s": 0.0859435,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000443177
+        }
+      }
+    },
+    {
+      "sequence": 173,
+      "elapsed_s": 346.0,
+      "environment": {
+        "temperature_c": 23.34,
+        "relative_humidity_pct": 66.45,
+        "soil_water_content_pct": 36.75,
+        "co2_ppm": 479.4
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2064,
+          "angle_deg": 331.5678,
+          "angular_velocity_rad_s": 0.1263339,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001596026
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8131,
+          "angle_deg": 222.0174,
+          "angular_velocity_rad_s": 0.0851476,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000435007
+        }
+      }
+    },
+    {
+      "sequence": 174,
+      "elapsed_s": 348.0,
+      "environment": {
+        "temperature_c": 23.34,
+        "relative_humidity_pct": 66.3,
+        "soil_water_content_pct": 36.78,
+        "co2_ppm": 482.1
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2095,
+          "angle_deg": 346.0632,
+          "angular_velocity_rad_s": 0.1266585,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001604239
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8175,
+          "angle_deg": 231.801,
+          "angular_velocity_rad_s": 0.0856084,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000439728
+        }
+      }
+    },
+    {
+      "sequence": 175,
+      "elapsed_s": 350.0,
+      "environment": {
+        "temperature_c": 23.34,
+        "relative_humidity_pct": 66.21,
+        "soil_water_content_pct": 36.71,
+        "co2_ppm": 480.6
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2115,
+          "angle_deg": 0.5892,
+          "angular_velocity_rad_s": 0.126868,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001609549
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8177,
+          "angle_deg": 241.6122,
+          "angular_velocity_rad_s": 0.0856293,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000439943
+        }
+      }
+    },
+    {
+      "sequence": 176,
+      "elapsed_s": 352.0,
+      "environment": {
+        "temperature_c": 23.3,
+        "relative_humidity_pct": 66.41,
+        "soil_water_content_pct": 36.73,
+        "co2_ppm": 479.0
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.213,
+          "angle_deg": 15.1362,
+          "angular_velocity_rad_s": 0.1270251,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001613537
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.817,
+          "angle_deg": 251.4204,
+          "angular_velocity_rad_s": 0.085556,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.00043919
+        }
+      }
+    },
+    {
+      "sequence": 177,
+      "elapsed_s": 354.0,
+      "environment": {
+        "temperature_c": 23.35,
+        "relative_humidity_pct": 66.45,
+        "soil_water_content_pct": 36.77,
+        "co2_ppm": 480.8
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2097,
+          "angle_deg": 29.6724,
+          "angular_velocity_rad_s": 0.1266795,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001604769
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8137,
+          "angle_deg": 261.2046,
+          "angular_velocity_rad_s": 0.0852105,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000435649
+        }
+      }
+    },
+    {
+      "sequence": 178,
+      "elapsed_s": 356.0,
+      "environment": {
+        "temperature_c": 23.28,
+        "relative_humidity_pct": 66.66,
+        "soil_water_content_pct": 36.71,
+        "co2_ppm": 479.8
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.213,
+          "angle_deg": 44.2086,
+          "angular_velocity_rad_s": 0.1270251,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001613537
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8157,
+          "angle_deg": 270.981,
+          "angular_velocity_rad_s": 0.0854199,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000437794
+        }
+      }
+    },
+    {
+      "sequence": 179,
+      "elapsed_s": 358.0,
+      "environment": {
+        "temperature_c": 23.3,
+        "relative_humidity_pct": 66.18,
+        "soil_water_content_pct": 36.71,
+        "co2_ppm": 477.8
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.215,
+          "angle_deg": 58.7766,
+          "angular_velocity_rad_s": 0.1272345,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001618862
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.8133,
+          "angle_deg": 280.755,
+          "angular_velocity_rad_s": 0.0851686,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000435221
+        }
+      }
+    },
+    {
+      "sequence": 180,
+      "elapsed_s": 360.0,
+      "environment": {
+        "temperature_c": 23.29,
+        "relative_humidity_pct": 66.38,
+        "soil_water_content_pct": 36.73,
+        "co2_ppm": 481.1
+      },
+      "mechanics": {
+        "outer_axis": {
+          "target_rpm": 1.2,
+          "speed_rpm": 1.2149,
+          "angle_deg": 73.356,
+          "angular_velocity_rad_s": 0.127224,
+          "radius_m": 0.1,
+          "centripetal_acceleration_m_s2": 0.001618595
+        },
+        "inner_axis": {
+          "target_rpm": 0.8,
+          "speed_rpm": 0.816,
+          "angle_deg": 290.5308,
+          "angular_velocity_rad_s": 0.0854513,
+          "radius_m": 0.06,
+          "centripetal_acceleration_m_s2": 0.000438116
+        }
+      }
+    }
+  ]
+}
